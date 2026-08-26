@@ -10,6 +10,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "SIDARA Admin",
   description: "Dashboard pengelolaan SIDARA",
+  icons: {
+    icon: '/images/logo_desa.png?v=3',
+    shortcut: '/images/logo_desa.png?v=3',
+    apple: '/images/logo_desa.png?v=3',
+  },
 };
 
 export default function RootLayout({
